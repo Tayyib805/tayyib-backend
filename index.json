@@ -1,0 +1,68 @@
+{
+ "source": "overture",
+ "release": "2026-11-18.0",
+ "generated_at": "2026-12-05T17:56:25+00:00",
+ "areas": [
+  {
+   "scope": "us-ca-orange-county",
+   "label": "Orange County, CA",
+   "source": "overture",
+   "file": "us-ca-orange-county.json",
+   "generated_at": "2026-12-05T17:56:25+00:00",
+   "count": 6,
+   "marked_halal": 2,
+   "bbox": [
+    33.38,
+    -118.13,
+    33.95,
+    -117.41
+   ]
+  },
+  {
+   "scope": "us-nj-north",
+   "label": "North Jersey",
+   "source": "overture",
+   "file": "us-nj-north.json",
+   "generated_at": "2026-12-05T17:56:25+00:00",
+   "count": 16,
+   "marked_halal": 6,
+   "bbox": [
+    40.48,
+    -74.5,
+    41.05,
+    -73.9
+   ]
+  },
+  {
+   "scope": "north-america",
+   "label": "United States and Canada",
+   "source": "overture",
+   "file": "north-america.json",
+   "generated_at": "2026-12-05T17:56:25+00:00",
+   "count": 2878,
+   "marked_halal": 2878,
+   "bbox": [
+    18.8,
+    -170.0,
+    71.6,
+    -52.0
+   ]
+  },
+  {
+   "scope": "north-america",
+   "label": "United States and Canada",
+   "source": "osm",
+   "file": "osm-north-america.json",
+   "generated_at": "2026-11-10T06:06:14+00:00",
+   "count": 1579,
+   "marked_halal": 1579,
+   "bbox": [
+    18.8,
+    -170.0,
+    71.6,
+    -52.0
+   ]
+  }
+ ],
+ "attribution": "Overture Maps Foundation, overturemaps.org; OpenStreetMap contributors, openstreetmap.org/copyright"
+}
